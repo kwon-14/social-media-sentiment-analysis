@@ -26,3 +26,11 @@ Python、SnowNLP中文情感分析、数据可视化
 - 情感分布可视化统计
 - Research on simulated social media comment data
 - 基于模拟社交媒体评论数据开展研究
+
+## 本地运行 / Run locally
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+内置 10 条模拟评论，可按情感标签筛选。
